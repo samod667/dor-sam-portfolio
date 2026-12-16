@@ -32,7 +32,7 @@ window.DOR_SITE = {
     {
       "title": "Lava — Marketing Concept",
       "category": "Sound design",
-      "image": "assets/lava-stage.jpg",
+      "image": "assets/lava-logo-end.jpg",
       "video": "assets/video/web/lava-final.mp4",
       "description": "A marketing concept for Lava, inspired by the NVIDIA GTC event in Berlin. Sound design by Dor Sam.",
       "hoverImage": "assets/lava-hover.jpg"
