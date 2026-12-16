@@ -232,7 +232,6 @@ body:has(.work-dialog[open]) { overflow:hidden; }
 .about-copy p,.about-copy p+p,.about-copy .bio-note,
 .identity p,.section-top p,.work-card-info p,.track-artist,.track-role,
 .contact-copy p,.footer-bottom,.platform-pending { color:var(--muted); }
-.about-copy p:not(.bio-note):nth-of-type(2) { color:var(--ink); }
 .theater-mode .dialog-details #dialogDescription { color:#d0d0d0; }
 .theater-mode #dialogMode,.theater-mode .dialog-kicker,
 .theater-mode #dialogRole,.theater-mode .dialog-note { color:#aaa; }
