@@ -16,10 +16,10 @@ window.DOR_SITE = {
     {
       "title": "Agora — Cortex Teaser",
       "category": "Sound design · Original music",
-      "image": "assets/cortex-teaser-architecture.jpg",
+      "image": "assets/cortex-teaser-assistant.jpg",
       "video": "assets/video/web/cortex-final.mp4",
       "description": "A video teaser introducing Cortex, Agora’s new AI product. Sound design and original music by Dor Sam.",
-      "hoverImage": "assets/cortex-teaser-assistant.jpg"
+      "hoverImage": "assets/cortex-teaser-architecture.jpg"
     },
     {
       "title": "Agora — Marketing Film",
